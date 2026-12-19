@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Retour vers le tableau de bord…</title>
+</head>
+<body style="background:#0B1028;color:#F4EDE1;font-family:Segoe UI,sans-serif;padding:40px">
+<p>Retour vers le tableau de bord…</p>
+<script>
+  // TikTok exige une adresse https : cette page renvoie la réponse de TikTok
+  // vers le tableau de bord qui tourne sur l'ordinateur (le code seul ne sert à rien sans le secret de l'appli).
+  location.replace('http://localhost:4747/oauth/tiktok' + location.search);
+</script>
+<noscript><p>Active JavaScript, ou recopie l'adresse de cette page en remplaçant le début par http://localhost:4747/oauth/tiktok</p></noscript>
+</body>
+</html>

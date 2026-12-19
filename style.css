@@ -1,0 +1,7 @@
+body { margin: 0; background: #0B1028; color: #F4EDE1; font-family: "Segoe UI", system-ui, sans-serif; line-height: 1.6; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 24px; }
+h1 { color: #F5C04A; }
+h2 { font-size: 1.1rem; margin-top: 28px; }
+a { color: #F5C04A; }
+hr { border: 0; border-top: 1px solid #2A3157; margin: 32px 0; }
+.petit { font-size: .9rem; opacity: .8; }
